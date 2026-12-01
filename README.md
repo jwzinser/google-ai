@@ -57,6 +57,8 @@ jupyter lab notebooks/
 | `15_flight_booking_flow.py` | **Flow agent**: the same book_flight tool, but with the step sequence (extract → validate → book → confirm) fixed in code instead of decided by the model |
 | `16_generate_content_internals.py` | **Is it one LLM call or a loop?**: proves, with an instrumented tool function, when `generate_content` is exactly one round trip vs. when the SDK loops multiple calls for you |
 | `17_rag_methods_and_eval.py` | **Doing RAG properly**: dense, BM25 (from scratch), hybrid (RRF), and LLM reranking on the same corpus — plus retrieval metrics (Recall/Precision/MRR/NDCG) and a Gemini-as-judge groundedness eval, all from scratch |
+| `18_embedding_search_methods.py` | **How vector search actually finds nearest neighbors**: exact/brute-force, LSH, IVF, NSW (HNSW's core mechanism), and Product Quantization, all from scratch on synthetic data, with real recall/speed tradeoffs — no API calls |
+| `19_generating_eval_data.py` | **How eval data is actually generated in practice**: synthetic query generation + quality filtering, LLM-as-judge relevance labeling for external queries, and TREC-style pooling — includes a real run where the filter rejected 87.5% of generated questions |
 
 Each `.py` file above has a matching notebook in `notebooks/`.
 
